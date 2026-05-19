@@ -5,37 +5,12 @@
     <p align="center">
         简体中文 | <a href="/README-en.md" style="margin-left: 5px">English </a>
     </p>
-    <p align="center">
-        <a href="https://github.com/DevSimple007/email/tree/main?tab=MIT-1-ov-file" target="_blank" >
-            <img src="https://img.shields.io/badge/license-MIT-green" />
-        </a>
-        <a href="https://github.com/DevSimple007/email/releases" target="_blank" >
-            <img src="https://img.shields.io/github/v/release/DevSimple007/email" alt="releases" />
-        </a>
-        <a href="https://github.com/DevSimple007/email/issues" >
-            <img src="https://img.shields.io/github/issues/DevSimple007/email" alt="issues" />
-        </a>
-        <a href="https://github.com/DevSimple007/email/stargazers" target="_blank">
-            <img src="https://img.shields.io/github/stars/DevSimple007/email" alt="stargazers" />
-        </a>
-        <a href="https://github.com/DevSimple007/email/forks" target="_blank" >
-            <img src="https://img.shields.io/github/forks/DevSimple007/email" alt="forks" />
-        </a>
-    </p>
 </p>
 
 
 ## 项目简介
 
 只需要一个域名，就可以创建多个不同的邮箱，类似各大邮箱平台，本项目支持部署到 Cloudflare Workers ，降低服务器成本，搭建自己的邮箱服务
-
-## 项目展示
-
-| ![](/doc/demo/demo1.png) | ![](/doc/demo/demo2.png) |
-|-----------------------|-----------------------|
-| ![](/doc/demo/demo3.png) | ![](/doc/demo/demo4.png) |
-
-
 
 
 ## 功能介绍
@@ -129,6 +104,4 @@ cloud-mail
 └── └── env.release				# 项目配置
 ```
 
-## 许可证
 
-本项目采用 [MIT](LICENSE) 许可证

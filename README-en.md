@@ -5,33 +5,10 @@
     <p align="center">
        <a href="/README.md" style="margin-left: 5px">简体中文</a> | English
     </p>
-    <p align="center">
-        <a href="https://github.com/DevSimple007/email/tree/main?tab=MIT-1-ov-file" target="_blank" >
-            <img src="https://img.shields.io/badge/license-MIT-green" />
-        </a>
-        <a href="https://github.com/DevSimple007/email/releases" target="_blank" >
-            <img src="https://img.shields.io/github/v/release/DevSimple007/email" alt="releases" />
-        </a>
-        <a href="https://github.com/DevSimple007/email/issues" >
-            <img src="https://img.shields.io/github/issues/DevSimple007/email" alt="issues" />
-        </a>
-        <a href="https://github.com/DevSimple007/email/stargazers" target="_blank">
-            <img src="https://img.shields.io/github/stars/DevSimple007/email" alt="stargazers" />
-        </a>
-        <a href="https://github.com/DevSimple007/email/forks" target="_blank" >
-            <img src="https://img.shields.io/github/forks/DevSimple007/email" alt="forks" />
-        </a>
-    </p>
 </p>
 
 ## Description
 With only one domain, you can create multiple different email addresses, similar to major email platforms. This project can be deployed on Cloudflare Workers to reduce server costs and build your own email service.
-
-## Project Showcase
-
-| ![](/doc/demo/demo1.png) | ![](/doc/demo/demo2.png) |
-|--------------------------|--------------------------|
-| ![](/doc/demo/demo3.png) | ![](/doc/demo/demo4.png) |
 
 ## Features
 
@@ -122,7 +99,3 @@ cloud-mail
 └── └── env.release				# Environment configuration
 
 ```
-
-## License
-
-This project is licensed under the [MIT](LICENSE) license.
