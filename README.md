@@ -1,16 +1,12 @@
 <p align="center">
-    <img src="doc/demo/logo.png" width="80px" />
+    <img src="doc/demo/logo1.png" width="80px" />
     <h1 align="center">Cloud Mail</h1>
-    <p align="center">基于 Cloudflare 的简约响应式邮箱服务，支持邮件发送、附件收发</p>
+    <p align="center">基于 Cloudflare 的响应式邮箱服务</p>
     <p align="center">
         简体中文 | <a href="/README-en.md" style="margin-left: 5px">English </a>
     </p>
 </p>
 
-
-## 项目简介
-
-只需要一个域名，就可以创建多个不同的邮箱，类似各大邮箱平台，本项目支持部署到 Cloudflare Workers ，降低服务器成本，搭建自己的邮箱服务
 
 
 ## 功能介绍
